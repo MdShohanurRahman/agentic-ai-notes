@@ -1,5 +1,7 @@
 # Agentic AI Notes
 
+Repository: **`agentic-ai-notes`**
+
 Theory-first notes for understanding **AI terms** and **Agentic AI** before writing code.
 
 Study in order. Each note is short, uses plain English, and includes an example or diagram when it helps.
