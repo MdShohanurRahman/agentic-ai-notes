@@ -21,11 +21,11 @@ flowchart TB
 
 Inner circle is also part of every outer circle.
 
-So: **Generative AI ⊂ DL ⊂ ML ⊂ AI**
-
 - ChatGPT-style models sit in the innermost circle → they are GenAI, DL, ML, and AI
 - A neural face-unlock model can be DL/ML/AI without being Generative AI
 - Old rule-based chess can be AI without being ML
+
+> Most modern Generative AI systems are built using Deep Learning, which is a subset of Machine Learning, itself a subset of AI. However, generative models do not necessarily have to use deep learning.
 
 | Term | Plain meaning | Everyday example |
 | --- | --- | --- |
